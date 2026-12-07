@@ -1,0 +1,72 @@
+
+========================================
+INICIO DE SYSAUDIT
+========================================
+Fecha: 2026-12-07 15:11:17
+Usuario: matyaz-paredes
+Equipo: fedora
+Sistema: Fedora Linux 45 (Workstation Edition)
+PowerShell: 7.6.9
+========================================
+
+[2026-12-07 15:11:24] [INFO] Prueba del sistema de registros.
+[2026-12-07 15:11:24] [WARNING] Mensaje de advertencia de prueba.
+[2026-12-07 15:11:26] [SUCCESS] Prueba completada correctamente.
+[2026-12-07 15:11:33] [SUCCESS] SysAudit finalizado. Duracion: 00:00:16.1348573
+
+========================================
+FIN DE SYSAUDIT
+Fecha: 2026-12-07 15:11:33
+========================================
+
+
+========================================
+INICIO DE SYSAUDIT
+========================================
+Fecha: 2026-12-07 15:12:13
+Usuario: matyaz-paredes
+Equipo: fedora
+Sistema: Fedora Linux 45 (Workstation Edition)
+PowerShell: 7.6.9
+========================================
+
+[2026-12-07 15:12:13] [INFO] Segunda ejecucion de prueba.
+[2026-12-07 15:12:16] [SUCCESS] SysAudit finalizado. Duracion: 00:00:03.0381623
+
+========================================
+FIN DE SYSAUDIT
+Fecha: 2026-12-07 15:12:16
+========================================
+
+
+========================================
+INICIO DE SYSAUDIT
+========================================
+Fecha: 2026-12-07 15:23:29
+Usuario: matyaz-paredes
+Equipo: fedora
+Sistema: Fedora Linux 45 (Workstation Edition)
+PowerShell: 7.6.9
+========================================
+
+[2026-12-07 15:23:29] [INFO] Sistema SysAudit iniciado.
+[2026-12-07 15:23:29] [SUCCESS] Modulo cargado: SystemInfo.ps1
+[2026-12-07 15:23:29] [SUCCESS] Modulo cargado: Storage.ps1
+[2026-12-07 15:23:29] [SUCCESS] Modulo cargado: Processes.ps1
+[2026-12-07 15:23:29] [SUCCESS] Modulo cargado: Network.ps1
+[2026-12-07 15:23:29] [SUCCESS] Modulo cargado: Services.ps1
+[2026-12-07 15:23:29] [SUCCESS] Modulo cargado: Security.ps1
+[2026-12-07 15:23:29] [SUCCESS] Modulo cargado: Reports.ps1
+[2026-12-07 15:23:29] [SUCCESS] Modulo cargado: Maintenance.ps1
+[2026-12-07 15:23:29] [SUCCESS] Modulo cargado: RemoteAudit.ps1
+[2026-12-07 15:23:35] [INFO] Opcion seleccionada: 1
+[2026-12-07 15:23:37] [INFO] Opcion seleccionada: 11
+[2026-12-07 15:24:22] [INFO] Opcion seleccionada: 0
+[2026-12-07 15:24:22] [INFO] El usuario solicito cerrar SysAudit.
+[2026-12-07 15:24:22] [SUCCESS] SysAudit finalizado. Duracion: 00:00:53.2030486
+
+========================================
+FIN DE SYSAUDIT
+Fecha: 2026-12-07 15:24:22
+========================================
+
