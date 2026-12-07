@@ -72,27 +72,27 @@ do {
     switch ($Option) {
 
         "1" {
-            Get-SystemInfo
+            Show-SystemInfo
         }
 
         "2" {
-            Get-StorageInfo
+            Show-StorageInfo
         }
 
         "3" {
-            Get-ProcessInfo
+            Show-ProcessInfo
         }
 
         "4" {
-            Get-NetworkInfo
+            Show-NetworkInfo
         }
 
         "5" {
-            Get-ServiceInfo
+            Show-ServiceInfo
         }
 
         "6" {
-            Get-SecurityInfo
+            Show-SecurityInfo
         }
 
         "7" {

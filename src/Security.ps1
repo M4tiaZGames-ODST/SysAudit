@@ -2,12 +2,10 @@
 # ==========================================
 # SysAudit - Security
 # Comprobaciones basicas de seguridad
-# Version: 1.0.0
+# Version: 1.1.0
 # ==========================================
 
 function Get-SecurityInfo {
-
-    Write-Host "`n=== AUDITORIA DE SEGURIDAD ===" -ForegroundColor Cyan
 
     $SecurityInfo = @()
 
@@ -56,11 +54,12 @@ function Get-SecurityInfo {
         # Comprobar firewalld
         if (Get-Command systemctl -ErrorAction SilentlyContinue) {
 
-            $Firewall = systemctl is-active firewalld 2>$null
+            $Firewall = & systemctl is-active firewalld 2>$null
+            $FirewallExitCode = $LASTEXITCODE
 
             $SecurityInfo += [PSCustomObject]@{
                 Comprobacion = "Firewall firewalld"
-                Resultado = if ($LASTEXITCODE -eq 0) {
+                Resultado = if ($FirewallExitCode -eq 0) {
                     "Activado"
                 } else {
                     "Inactivo"
@@ -71,23 +70,40 @@ function Get-SecurityInfo {
         # Comprobar SELinux
         if (Get-Command getenforce -ErrorAction SilentlyContinue) {
 
-            $SELinux = getenforce
+            $SELinux = & getenforce 2>$null
+            $SELinuxExitCode = $LASTEXITCODE
 
-            $SecurityInfo += [PSCustomObject]@{
-                Comprobacion = "SELinux"
-                Resultado = $SELinux
+            if ($SELinuxExitCode -eq 0) {
+                $SecurityInfo += [PSCustomObject]@{
+                    Comprobacion = "SELinux"
+                    Resultado = $SELinux
+                }
             }
         }
     }
     else {
-        Write-Warning "Sistema operativo no compatible."
-        return
+        throw "Sistema operativo no compatible."
     }
 
-    if ($SecurityInfo.Count -gt 0) {
-        $SecurityInfo | Format-Table -AutoSize
+    return $SecurityInfo
+}
+
+function Show-SecurityInfo {
+
+    Write-Host "`n=== AUDITORIA DE SEGURIDAD ===" -ForegroundColor Cyan
+
+    try {
+
+        $Security = @(Get-SecurityInfo)
+
+        if ($Security.Count -gt 0) {
+            $Security | Format-Table Comprobacion, Resultado -AutoSize
+        }
+        else {
+            Write-Warning "No se obtuvieron resultados de seguridad."
+        }
     }
-    else {
-        Write-Warning "No se obtuvieron resultados de seguridad."
+    catch {
+        Write-Error "SysAudit: Error obteniendo informacion de seguridad: $_"
     }
 }

@@ -1,0 +1,1477 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SysAudit - Informe</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            color: #222;
+            margin: 40px;
+        }
+
+        header {
+            background: #202b3c;
+            color: white;
+            padding: 25px;
+            border-radius: 8px;
+        }
+
+        section {
+            background: white;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        pre {
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+            font-family: Consolas, monospace;
+        }
+
+        h2 {
+            color: #245b91;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>SysAudit</h1>
+        <h2>Informe de diagnostico</h2>
+        <p>Equipo: fedora</p>
+        <p>Usuario: matyaz-paredes</p>
+        <p>Sistema: Fedora Linux 45 (Workstation Edition)</p>
+        <p>Fecha: 07-12-2026 15:04:06</p>
+    </header>
+
+    <section>
+    <h2>Informacion del sistema</h2>
+    <p>Estado: Completado</p>
+    <pre>[
+  {
+    &quot;Equipo&quot;: &quot;fedora&quot;,
+    &quot;Sistema&quot;: &quot;Linux&quot;,
+    &quot;VersionSO&quot;: &quot;7.3.6.300&quot;,
+    &quot;Arquitectura&quot;: &quot;X64&quot;,
+    &quot;Procesadores&quot;: 4,
+    &quot;Usuario&quot;: &quot;matyaz-paredes&quot;,
+    &quot;PowerShell&quot;: &quot;7.6.9&quot;,
+    &quot;Fecha&quot;: &quot;2026-12-07T15:04:06.2747144-03:00&quot;
+  }
+]</pre>
+</section>
+<section>
+    <h2>Almacenamiento</h2>
+    <p>Estado: Completado</p>
+    <pre>[
+  {
+    &quot;Dispositivo&quot;: &quot;/dev/sda3&quot;,
+    &quot;Sistema&quot;: &quot;btrfs&quot;,
+    &quot;TotalGB&quot;: 928.93,
+    &quot;UsadoGB&quot;: 74.8,
+    &quot;LibreGB&quot;: 852.79,
+    &quot;Uso&quot;: &quot;9%&quot;,
+    &quot;Montaje&quot;: &quot;/&quot;
+  },
+  {
+    &quot;Dispositivo&quot;: &quot;efivarfs&quot;,
+    &quot;Sistema&quot;: &quot;efivarfs&quot;,
+    &quot;TotalGB&quot;: 0.0,
+    &quot;UsadoGB&quot;: 0.0,
+    &quot;LibreGB&quot;: 0.0,
+    &quot;Uso&quot;: &quot;96%&quot;,
+    &quot;Montaje&quot;: &quot;/sys/firmware/efi/efivars&quot;
+  },
+  {
+    &quot;Dispositivo&quot;: &quot;/dev/sda3&quot;,
+    &quot;Sistema&quot;: &quot;btrfs&quot;,
+    &quot;TotalGB&quot;: 928.93,
+    &quot;UsadoGB&quot;: 74.8,
+    &quot;LibreGB&quot;: 852.79,
+    &quot;Uso&quot;: &quot;9%&quot;,
+    &quot;Montaje&quot;: &quot;/home&quot;
+  },
+  {
+    &quot;Dispositivo&quot;: &quot;/dev/sda2&quot;,
+    &quot;Sistema&quot;: &quot;ext4&quot;,
+    &quot;TotalGB&quot;: 1.9,
+    &quot;UsadoGB&quot;: 0.66,
+    &quot;LibreGB&quot;: 1.12,
+    &quot;Uso&quot;: &quot;38%&quot;,
+    &quot;Montaje&quot;: &quot;/boot&quot;
+  },
+  {
+    &quot;Dispositivo&quot;: &quot;/dev/sda1&quot;,
+    &quot;Sistema&quot;: &quot;vfat&quot;,
+    &quot;TotalGB&quot;: 0.58,
+    &quot;UsadoGB&quot;: 0.02,
+    &quot;LibreGB&quot;: 0.57,
+    &quot;Uso&quot;: &quot;4%&quot;,
+    &quot;Montaje&quot;: &quot;/boot/efi&quot;
+  }
+]</pre>
+</section>
+<section>
+    <h2>Procesos</h2>
+    <p>Estado: Completado</p>
+    <pre>[
+  {
+    &quot;Nombre&quot;: &quot;chrome --type=renderer --crashpad-handler-pid=9 --enable-crash-reporter=,stable --change-stack-guard-on-fork=enable --ozone-platform=wayland --lang=es-419 --num-raster-threads=2 --enable-main-frame-before-activation --renderer-client-id=17 --launch-time-ticks=738941137 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,8360544001056492974,584512825105893271,1572864 --field-trial-handle=3,i,9772180136682403702,16261039081466399471,262144 --variations-seed-version --pseudonymization-salt-handle=7,i,15612900448819258404,12468424280803911933,4 --trace-process-track-uuid=3190709002241582927&quot;,
+    &quot;PID&quot;: 8030,
+    &quot;Memoria&quot;: 626.08,
+    &quot;CPU&quot;: 780.36
+  },
+  {
+    &quot;Nombre&quot;: &quot;gnome-shell&quot;,
+    &quot;PID&quot;: 2585,
+    &quot;Memoria&quot;: 295.46,
+    &quot;CPU&quot;: 606.72
+  },
+  {
+    &quot;Nombre&quot;: &quot;com.vscodium.co&quot;,
+    &quot;PID&quot;: 8796,
+    &quot;Memoria&quot;: 375.27,
+    &quot;CPU&quot;: 239.85
+  },
+  {
+    &quot;Nombre&quot;: &quot;chrome&quot;,
+    &quot;PID&quot;: 6887,
+    &quot;Memoria&quot;: 186.67,
+    &quot;CPU&quot;: 192.95
+  },
+  {
+    &quot;Nombre&quot;: &quot;chrome --class=org.ecosia.Browser --ozone-platform-hint=auto&quot;,
+    &quot;PID&quot;: 6392,
+    &quot;Memoria&quot;: 428.55,
+    &quot;CPU&quot;: 167.5
+  },
+  {
+    &quot;Nombre&quot;: &quot;opencode&quot;,
+    &quot;PID&quot;: 4349,
+    &quot;Memoria&quot;: 328.66,
+    &quot;CPU&quot;: 128.51
+  },
+  {
+    &quot;Nombre&quot;: &quot;com.vscodium.co&quot;,
+    &quot;PID&quot;: 8759,
+    &quot;Memoria&quot;: 151.72,
+    &quot;CPU&quot;: 72.98
+  },
+  {
+    &quot;Nombre&quot;: &quot;pwsh&quot;,
+    &quot;PID&quot;: 9772,
+    &quot;Memoria&quot;: 248.34,
+    &quot;CPU&quot;: 65.4
+  },
+  {
+    &quot;Nombre&quot;: &quot;com.vscodium.co&quot;,
+    &quot;PID&quot;: 8692,
+    &quot;Memoria&quot;: 245.84,
+    &quot;CPU&quot;: 49.5
+  },
+  {
+    &quot;Nombre&quot;: &quot;ptyxis&quot;,
+    &quot;PID&quot;: 11499,
+    &quot;Memoria&quot;: 121.8,
+    &quot;CPU&quot;: 48.74
+  },
+  {
+    &quot;Nombre&quot;: &quot;pwsh&quot;,
+    &quot;PID&quot;: 11911,
+    &quot;Memoria&quot;: 202.18,
+    &quot;CPU&quot;: 45.5
+  },
+  {
+    &quot;Nombre&quot;: &quot;chrome&quot;,
+    &quot;PID&quot;: 6901,
+    &quot;Memoria&quot;: 130.6,
+    &quot;CPU&quot;: 37.61
+  },
+  {
+    &quot;Nombre&quot;: &quot;ibus-daemon&quot;,
+    &quot;PID&quot;: 2728,
+    &quot;Memoria&quot;: 11.78,
+    &quot;CPU&quot;: 29.8
+  },
+  {
+    &quot;Nombre&quot;: &quot;com.vscodium.co&quot;,
+    &quot;PID&quot;: 9625,
+    &quot;Memoria&quot;: 192.15,
+    &quot;CPU&quot;: 19.77
+  },
+  {
+    &quot;Nombre&quot;: &quot;chrome --type=renderer --crashpad-handler-pid=9 --enable-crash-reporter=,stable --extension-process --change-stack-guard-on-fork=enable --ozone-platform=wayland --lang=es-419 --num-raster-threads=2 --enable-main-frame-before-activation --renderer-client-id=8 --launch-time-ticks=513022229 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,17752015454169599712,17328350113993334047,1572864 --field-trial-handle=3,i,9772180136682403702,16261039081466399471,262144 --variations-seed-version --pseudonymization-salt-handle=7,i,15612900448819258404,12468424280803911933,4 --trace-process-track-uuid=3190708993808206286&quot;,
+    &quot;PID&quot;: 6979,
+    &quot;Memoria&quot;: 195.01,
+    &quot;CPU&quot;: 14.62
+  },
+  {
+    &quot;Nombre&quot;: &quot;btrfs-transaction&quot;,
+    &quot;PID&quot;: 399,
+    &quot;Memoria&quot;: 0.0,
+    &quot;CPU&quot;: 14.33
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-oomd&quot;,
+    &quot;PID&quot;: 573,
+    &quot;Memoria&quot;: 5.91,
+    &quot;CPU&quot;: 14.27
+  },
+  {
+    &quot;Nombre&quot;: &quot;ibus-extension-gtk3&quot;,
+    &quot;PID&quot;: 2782,
+    &quot;Memoria&quot;: 39.67,
+    &quot;CPU&quot;: 12.02
+  },
+  {
+    &quot;Nombre&quot;: &quot;com.vscodium.co&quot;,
+    &quot;PID&quot;: 8846,
+    &quot;Memoria&quot;: 131.57,
+    &quot;CPU&quot;: 9.66
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd&quot;,
+    &quot;PID&quot;: 1,
+    &quot;Memoria&quot;: 21.81,
+    &quot;CPU&quot;: 9.44
+  }
+]</pre>
+</section>
+<section>
+    <h2>Red</h2>
+    <p>Estado: Completado</p>
+    <pre>[
+  {
+    &quot;Interfaz&quot;: &quot;wlo1&quot;,
+    &quot;IPv4&quot;: &quot;192.168.1.17/24&quot;,
+    &quot;Gateway&quot;: &quot;192.168.1.254&quot;,
+    &quot;DNS&quot;: &quot;127.0.0.53&quot;
+  }
+]</pre>
+</section>
+<section>
+    <h2>Servicios</h2>
+    <p>Estado: Completado</p>
+    <pre>[
+  {
+    &quot;Nombre&quot;: &quot;abrt-journal-core.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;abrt-oops.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;abrt-vmcore.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;abrt-xorg.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;abrtd.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;accounts-daemon.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;akmods-keygen@akmods-keygen.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;akmods.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;alsa-restore.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;alsa-state.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;apparmor.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;atd.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;audit-rules.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;auditd.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;auth-rpcgss-module.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;authselect-apply-changes.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;auto-cpufreq.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;autofs.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;avahi-daemon.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;bluetooth.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;chronyd.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;colord.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;cpupower.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;crond.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;cups.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;dbus-broker.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;dm-event.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;dnf-makecache.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;dracut-cmdline.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;dracut-initqueue.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;dracut-mount.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;dracut-pre-mount.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;dracut-pre-pivot.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;dracut-pre-trigger.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;dracut-pre-udev.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;dracut-shutdown-onfailure.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;dracut-shutdown.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;ebtables.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;emergency.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;fips-crypto-policy-overlay.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;firewalld.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;flatpak-add-fedora-repos.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;flatpak-system-helper.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;foomaticrip-upgrade.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;fstrim.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;gdm.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;getty@tty1.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;grub2-systemd-integration.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;gssproxy.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;initrd-cleanup.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;initrd-parse-etc.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;initrd-switch-root.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;initrd-udevadm-cleanup-db.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;intel_lpmd.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;ip6tables.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;ipset.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;iptables.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;irqbalance.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;iscsi-init.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;iscsi-onboot.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;iscsi-shutdown.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;iscsi-starter.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;iscsi.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;iscsid.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;iscsiuio.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;kdump.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;kmod-static-nodes.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;kmsconvt@tty1.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;ldconfig.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;libvirtd.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;livesys-late.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;livesys.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;lm_sensors.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;logrotate.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;lvm2-lvmpolld.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;lvm2-monitor.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;mcelog.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;mdmonitor.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;mkinitcpio-generate-shutdown-ramfs.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;ModemManager.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;modprobe@configfs.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;modprobe@dm_mod.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;modprobe@drm.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;modprobe@efi_pstore.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;modprobe@fuse.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;modprobe@loop.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;NetworkManager-wait-online.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;NetworkManager.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;nfs-idmapd.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;nfs-mountd.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;nfs-server.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;nfs-utils.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;nfsdcld.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;nslcd.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;ntpd.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;ntpdate.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;pcscd.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;plocate-updatedb.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;plymouth-halt.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;plymouth-kexec.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;plymouth-poweroff.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;plymouth-quit-wait.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;plymouth-quit.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;plymouth-read-write.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;plymouth-reboot.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;plymouth-start.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;plymouth-switch-root-initramfs.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;plymouth-switch-root.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;polkit.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;power-profiles-daemon.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;raid-check.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;rc-local.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;rescue.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;rpc-gssd.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;rpc-statd-notify.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;rpc-statd.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;rpc-svcgssd.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;rpcbind.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;rpmdb-rebuild.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;rsyslog.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;rtkit-daemon.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;selinux-autorelabel-mark.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;smartd.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;sntp.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;ssh-host-keys-migration.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;sshd-keygen@ecdsa.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;sshd-keygen@ed25519.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;sshd-keygen@rsa.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;sshd.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;sssd-kcm.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;sssd.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;stratisd.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;switcheroo-control.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;syslog.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-ask-password-console.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-ask-password-plymouth.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-ask-password-wall.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-backlight@backlight:intel_backlight.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-battery-check.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-binfmt.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-boot-clear-sysfail.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-boot-random-seed.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-bsod.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-confext-initrd.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-confext.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-cryptenroll-firstboot.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-factory-reset-complete.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-firstboot.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-fsck-root.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-fsck@dev-disk-by\\x2duuid-0D29\\x2dDA8E.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-fsck@dev-disk-by\\x2duuid-9275a217\\x2d0914\\x2d44eb\\x2d9f03\\x2df107b1172f80.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-halt.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-hibernate-clear.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-hibernate-resume.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-homed-activate.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-homed.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-hostnamed.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-hwdb-update.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-importd.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-journal-catalog-update.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-journal-flush.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-journald.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-kexec.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-logind.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-machine-id-commit.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-machined.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-modules-load.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-network-generator.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-oomd.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-pcrlogin@1000.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-pcrmachine.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-pcrnvdone.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-pcrosseparator.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-pcrphase-initrd.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-pcrphase-sysinit.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-pcrphase.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-pcrproduct.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-poweroff.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-pstore.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-quotacheck-root.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-quotacheck.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-random-seed.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-reboot.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-remount-fs.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-repart.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-resolved.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-rfkill.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-soft-reboot.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-sysctl.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-sysext-initrd.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-sysext.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-sysusers.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-timesyncd.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-tmpfiles-clean.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-tmpfiles-setup-dev-early.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-tmpfiles-setup-dev.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-tmpfiles-setup.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-tpm2-setup-early.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-tpm2-setup.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-udev-load-credentials.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-udev-settle.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-udev-trigger.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-udevd.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-update-done.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-update-utmp.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-user-sessions.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-userdb-load-credentials.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-userdbd.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-vconsole-setup.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;systemd-zram-setup@zram0.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;thermald.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;tlp.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;tuned-ppd.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;tuned.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;udisks2.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;unbound-anchor.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;upower.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;uresourced.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;user-runtime-dir@1000.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;user@1000.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;vboxdrv.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;exited&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;vboxservice.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;vgauthd.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;virt-secret-init-encryption.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;virtinterfaced.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;virtlock.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;virtlockd.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;virtlogd.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;virtnetworkd.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;virtnodedevd.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;virtnwfilterd.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;virtproxyd.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;virtqemud.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;virtsecretd.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;virtstoraged.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;vmtoolsd.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;wpa_supplicant.service&quot;,
+    &quot;Estado&quot;: &quot;active&quot;,
+    &quot;Servicio&quot;: &quot;running&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;xencommons.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;xendomains.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  },
+  {
+    &quot;Nombre&quot;: &quot;ypbind.service&quot;,
+    &quot;Estado&quot;: &quot;inactive&quot;,
+    &quot;Servicio&quot;: &quot;dead&quot;
+  }
+]</pre>
+</section>
+<section>
+    <h2>Seguridad</h2>
+    <p>Estado: Completado</p>
+    <pre>[
+  {
+    &quot;Comprobacion&quot;: &quot;Firewall firewalld&quot;,
+    &quot;Resultado&quot;: &quot;Activado&quot;
+  },
+  {
+    &quot;Comprobacion&quot;: &quot;SELinux&quot;,
+    &quot;Resultado&quot;: &quot;Enforcing&quot;
+  }
+]</pre>
+</section>
+
+</body>
+</html>

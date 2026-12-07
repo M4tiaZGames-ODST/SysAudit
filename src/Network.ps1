@@ -2,88 +2,107 @@
 # ==========================================
 # SysAudit - Network
 # Informacion de red
-# Version: 1.0.0
+# Version: 1.1.0
 # ==========================================
 
 function Get-NetworkInfo {
 
-    Write-Host "`n=== INFORMACION DE RED ===" -ForegroundColor Cyan
+    $NetworkInfo = @()
 
-    try {
+    if ($IsWindows) {
 
-        $NetworkInfo = @()
+        $Interfaces = Get-NetIPConfiguration -ErrorAction Stop
 
-        if ($IsWindows) {
+        foreach ($Interface in $Interfaces) {
 
-            $Interfaces = Get-NetIPConfiguration -ErrorAction Stop
+            $IPv4 = $Interface.IPv4Address.IPAddress -join ", "
+            $Gateway = $Interface.IPv4DefaultGateway.NextHop -join ", "
+            $DNS = $Interface.DnsServer.ServerAddresses -join ", "
 
-            foreach ($Interface in $Interfaces) {
-
-                $IPv4 = $Interface.IPv4Address.IPAddress -join ", "
-                $Gateway = $Interface.IPv4DefaultGateway.NextHop -join ", "
-                $DNS = $Interface.DnsServer.ServerAddresses -join ", "
-
-                $NetworkInfo += [PSCustomObject]@{
-                    Interfaz = $Interface.InterfaceAlias
-                    IPv4     = if ($IPv4) { $IPv4 } else { "Sin direccion" }
-                    Gateway  = if ($Gateway) { $Gateway } else { "No disponible" }
-                    DNS      = if ($DNS) { $DNS } else { "No disponible" }
-                }
+            $NetworkInfo += [PSCustomObject]@{
+                Interfaz = $Interface.InterfaceAlias
+                IPv4     = if ($IPv4) { $IPv4 } else { "Sin direccion" }
+                Gateway  = if ($Gateway) { $Gateway } else { "No disponible" }
+                DNS      = if ($DNS) { $DNS } else { "No disponible" }
             }
         }
-        elseif ($IsLinux) {
+    }
+    elseif ($IsLinux) {
 
-            if (-not (Get-Command ip -ErrorAction SilentlyContinue)) {
-                throw "El comando ip no esta disponible."
+        if (-not (Get-Command ip -ErrorAction SilentlyContinue)) {
+            throw "El comando ip no esta disponible."
+        }
+
+        $Addresses = & ip -o -4 addr show scope global
+        $AddressExitCode = $LASTEXITCODE
+
+        if ($AddressExitCode -ne 0) {
+            throw "Error obteniendo direcciones IP. Codigo: $AddressExitCode"
+        }
+
+        $Routes = & ip route show default
+        $RouteExitCode = $LASTEXITCODE
+
+        if ($RouteExitCode -ne 0) {
+            throw "Error obteniendo rutas de red. Codigo: $RouteExitCode"
+        }
+
+        $DNS = Get-Content /etc/resolv.conf -ErrorAction Stop |
+            Where-Object { $_ -match '^\s*nameserver\s+' } |
+            ForEach-Object {
+                ($_ -replace '^\s*nameserver\s+', '').Trim()
             }
 
-            $Addresses = ip -o -4 addr show scope global
-            $Routes = ip route show default
+        foreach ($Line in $Addresses) {
 
-            $DNS = Get-Content /etc/resolv.conf -ErrorAction SilentlyContinue |
-                Where-Object { $_ -match '^\s*nameserver\s+' } |
-                ForEach-Object {
-                    ($_ -replace '^\s*nameserver\s+', '').Trim()
-                }
+            if ($Line -match '^\d+:\s+(\S+)\s+inet\s+(\S+)') {
 
-            foreach ($Line in $Addresses) {
+                $InterfaceName = $Matches[1]
+                $IPAddress = $Matches[2]
 
-                if ($Line -match '^\d+:\s+(\S+)\s+inet\s+(\S+)') {
-
-                    $InterfaceName = $Matches[1]
-                    $IPAddress = $Matches[2]
-
-                    $Gateway = $Routes |
-                        Where-Object { $_ -match "dev\s+$([regex]::Escape($InterfaceName))(\s|$)" } |
-                        ForEach-Object {
-                            if ($_ -match 'default via (\S+)') {
-                                $Matches[1]
-                            }
+                $Gateway = $Routes |
+                    Where-Object {
+                        $_ -match "dev\s+$([regex]::Escape($InterfaceName))(\s|$)"
+                    } |
+                    ForEach-Object {
+                        if ($_ -match 'default via (\S+)') {
+                            $Matches[1]
                         }
+                    }
 
-                    $NetworkInfo += [PSCustomObject]@{
-                        Interfaz = $InterfaceName
-                        IPv4     = $IPAddress
-                        Gateway  = if ($Gateway) {
-                            $Gateway -join ", "
-                        } else {
-                            "No disponible"
-                        }
-                        DNS      = if ($DNS) {
-                            $DNS -join ", "
-                        } else {
-                            "No disponible"
-                        }
+                $NetworkInfo += [PSCustomObject]@{
+                    Interfaz = $InterfaceName
+                    IPv4     = $IPAddress
+                    Gateway  = if ($Gateway) {
+                        $Gateway -join ", "
+                    } else {
+                        "No disponible"
+                    }
+                    DNS      = if ($DNS) {
+                        $DNS -join ", "
+                    } else {
+                        "No disponible"
                     }
                 }
             }
         }
-        else {
-            throw "Sistema operativo no compatible."
-        }
+    }
+    else {
+        throw "Sistema operativo no compatible."
+    }
 
-        if ($NetworkInfo.Count -gt 0) {
-            $NetworkInfo | Format-Table -AutoSize
+    return $NetworkInfo
+}
+
+function Show-NetworkInfo {
+
+    Write-Host "`n=== INFORMACION DE RED ===" -ForegroundColor Cyan
+
+    try {
+        $Network = @(Get-NetworkInfo)
+
+        if ($Network.Count -gt 0) {
+            $Network | Format-Table Interfaz, IPv4, Gateway, DNS -AutoSize
         }
         else {
             Write-Warning "No se encontraron interfaces con IPv4 global."

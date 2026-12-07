@@ -1,0 +1,1433 @@
+SYSAUDIT
+INFORME DE DIAGNOSTICO
+========================================
+
+Equipo: fedora
+Usuario: matyaz-paredes
+Sistema: Fedora Linux 45 (Workstation Edition)
+PowerShell: 7.6.9
+Fecha: 07-12-2026 15:03:02
+
+========================================
+RESULTADOS DE LA AUDITORIA
+========================================
+
+
+=== Informacion del sistema ===
+Estado: Completado
+[
+  {
+    "Equipo": "fedora",
+    "Sistema": "Linux",
+    "VersionSO": "7.3.6.300",
+    "Arquitectura": "X64",
+    "Procesadores": 4,
+    "Usuario": "matyaz-paredes",
+    "PowerShell": "7.6.9",
+    "Fecha": "2026-12-07T15:03:02.0525987-03:00"
+  }
+]
+
+=== Almacenamiento ===
+Estado: Completado
+[
+  {
+    "Dispositivo": "/dev/sda3",
+    "Sistema": "btrfs",
+    "TotalGB": 928.93,
+    "UsadoGB": 74.8,
+    "LibreGB": 852.79,
+    "Uso": "9%",
+    "Montaje": "/"
+  },
+  {
+    "Dispositivo": "efivarfs",
+    "Sistema": "efivarfs",
+    "TotalGB": 0.0,
+    "UsadoGB": 0.0,
+    "LibreGB": 0.0,
+    "Uso": "96%",
+    "Montaje": "/sys/firmware/efi/efivars"
+  },
+  {
+    "Dispositivo": "/dev/sda3",
+    "Sistema": "btrfs",
+    "TotalGB": 928.93,
+    "UsadoGB": 74.8,
+    "LibreGB": 852.79,
+    "Uso": "9%",
+    "Montaje": "/home"
+  },
+  {
+    "Dispositivo": "/dev/sda2",
+    "Sistema": "ext4",
+    "TotalGB": 1.9,
+    "UsadoGB": 0.66,
+    "LibreGB": 1.12,
+    "Uso": "38%",
+    "Montaje": "/boot"
+  },
+  {
+    "Dispositivo": "/dev/sda1",
+    "Sistema": "vfat",
+    "TotalGB": 0.58,
+    "UsadoGB": 0.02,
+    "LibreGB": 0.57,
+    "Uso": "4%",
+    "Montaje": "/boot/efi"
+  }
+]
+
+=== Procesos ===
+Estado: Completado
+[
+  {
+    "Nombre": "chrome --type=renderer --crashpad-handler-pid=9 --enable-crash-reporter=,stable --change-stack-guard-on-fork=enable --ozone-platform=wayland --lang=es-419 --num-raster-threads=2 --enable-main-frame-before-activation --renderer-client-id=17 --launch-time-ticks=738941137 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,8360544001056492974,584512825105893271,1572864 --field-trial-handle=3,i,9772180136682403702,16261039081466399471,262144 --variations-seed-version --pseudonymization-salt-handle=7,i,15612900448819258404,12468424280803911933,4 --trace-process-track-uuid=3190709002241582927",
+    "PID": 8030,
+    "Memoria": 681.28,
+    "CPU": 747.84
+  },
+  {
+    "Nombre": "gnome-shell",
+    "PID": 2585,
+    "Memoria": 294.96,
+    "CPU": 593.65
+  },
+  {
+    "Nombre": "com.vscodium.co",
+    "PID": 8796,
+    "Memoria": 376.61,
+    "CPU": 239.82
+  },
+  {
+    "Nombre": "chrome",
+    "PID": 6887,
+    "Memoria": 185.92,
+    "CPU": 188.86
+  },
+  {
+    "Nombre": "chrome --class=org.ecosia.Browser --ozone-platform-hint=auto",
+    "PID": 6392,
+    "Memoria": 428.3,
+    "CPU": 161.55
+  },
+  {
+    "Nombre": "opencode",
+    "PID": 4349,
+    "Memoria": 328.66,
+    "CPU": 128.19
+  },
+  {
+    "Nombre": "com.vscodium.co",
+    "PID": 8759,
+    "Memoria": 152.07,
+    "CPU": 72.97
+  },
+  {
+    "Nombre": "pwsh",
+    "PID": 9772,
+    "Memoria": 248.31,
+    "CPU": 65.35
+  },
+  {
+    "Nombre": "com.vscodium.co",
+    "PID": 8692,
+    "Memoria": 245.7,
+    "CPU": 49.43
+  },
+  {
+    "Nombre": "ptyxis",
+    "PID": 11499,
+    "Memoria": 121.8,
+    "CPU": 46.49
+  },
+  {
+    "Nombre": "pwsh",
+    "PID": 11911,
+    "Memoria": 201.56,
+    "CPU": 43.82
+  },
+  {
+    "Nombre": "chrome",
+    "PID": 6901,
+    "Memoria": 130.33,
+    "CPU": 37.27
+  },
+  {
+    "Nombre": "ibus-daemon",
+    "PID": 2728,
+    "Memoria": 11.78,
+    "CPU": 28.87
+  },
+  {
+    "Nombre": "com.vscodium.co",
+    "PID": 9625,
+    "Memoria": 192.12,
+    "CPU": 19.75
+  },
+  {
+    "Nombre": "chrome --type=renderer --crashpad-handler-pid=9 --enable-crash-reporter=,stable --extension-process --change-stack-guard-on-fork=enable --ozone-platform=wayland --lang=es-419 --num-raster-threads=2 --enable-main-frame-before-activation --renderer-client-id=8 --launch-time-ticks=513022229 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,17752015454169599712,17328350113993334047,1572864 --field-trial-handle=3,i,9772180136682403702,16261039081466399471,262144 --variations-seed-version --pseudonymization-salt-handle=7,i,15612900448819258404,12468424280803911933,4 --trace-process-track-uuid=3190708993808206286",
+    "PID": 6979,
+    "Memoria": 194.19,
+    "CPU": 14.46
+  },
+  {
+    "Nombre": "btrfs-transaction",
+    "PID": 399,
+    "Memoria": 0.0,
+    "CPU": 14.23
+  },
+  {
+    "Nombre": "systemd-oomd",
+    "PID": 573,
+    "Memoria": 5.91,
+    "CPU": 14.05
+  },
+  {
+    "Nombre": "ibus-extension-gtk3",
+    "PID": 2782,
+    "Memoria": 39.67,
+    "CPU": 11.87
+  },
+  {
+    "Nombre": "com.vscodium.co",
+    "PID": 8846,
+    "Memoria": 131.57,
+    "CPU": 9.65
+  },
+  {
+    "Nombre": "systemd",
+    "PID": 1,
+    "Memoria": 21.81,
+    "CPU": 9.25
+  }
+]
+
+=== Red ===
+Estado: Completado
+[
+  {
+    "Interfaz": "wlo1",
+    "IPv4": "192.168.1.17/24",
+    "Gateway": "192.168.1.254",
+    "DNS": "127.0.0.53"
+  }
+]
+
+=== Servicios ===
+Estado: Completado
+[
+  {
+    "Nombre": "abrt-journal-core.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "abrt-oops.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "abrt-vmcore.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "abrt-xorg.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "abrtd.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "accounts-daemon.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "akmods-keygen@akmods-keygen.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "akmods.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "alsa-restore.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "alsa-state.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "apparmor.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "atd.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "audit-rules.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "auditd.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "auth-rpcgss-module.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "authselect-apply-changes.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "auto-cpufreq.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "autofs.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "avahi-daemon.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "bluetooth.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "chronyd.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "colord.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "cpupower.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "crond.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "cups.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "dbus-broker.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "dm-event.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "dnf-makecache.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "dracut-cmdline.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "dracut-initqueue.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "dracut-mount.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "dracut-pre-mount.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "dracut-pre-pivot.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "dracut-pre-trigger.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "dracut-pre-udev.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "dracut-shutdown-onfailure.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "dracut-shutdown.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "ebtables.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "emergency.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "fips-crypto-policy-overlay.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "firewalld.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "flatpak-add-fedora-repos.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "flatpak-system-helper.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "foomaticrip-upgrade.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "fstrim.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "gdm.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "getty@tty1.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "grub2-systemd-integration.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "gssproxy.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "initrd-cleanup.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "initrd-parse-etc.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "initrd-switch-root.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "initrd-udevadm-cleanup-db.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "intel_lpmd.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "ip6tables.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "ipset.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "iptables.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "irqbalance.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "iscsi-init.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "iscsi-onboot.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "iscsi-shutdown.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "iscsi-starter.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "iscsi.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "iscsid.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "iscsiuio.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "kdump.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "kmod-static-nodes.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "kmsconvt@tty1.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "ldconfig.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "libvirtd.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "livesys-late.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "livesys.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "lm_sensors.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "logrotate.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "lvm2-lvmpolld.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "lvm2-monitor.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "mcelog.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "mdmonitor.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "mkinitcpio-generate-shutdown-ramfs.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "ModemManager.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "modprobe@configfs.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "modprobe@dm_mod.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "modprobe@drm.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "modprobe@efi_pstore.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "modprobe@fuse.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "modprobe@loop.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "NetworkManager-wait-online.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "NetworkManager.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "nfs-idmapd.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "nfs-mountd.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "nfs-server.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "nfs-utils.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "nfsdcld.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "nslcd.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "ntpd.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "ntpdate.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "pcscd.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "plocate-updatedb.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "plymouth-halt.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "plymouth-kexec.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "plymouth-poweroff.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "plymouth-quit-wait.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "plymouth-quit.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "plymouth-read-write.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "plymouth-reboot.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "plymouth-start.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "plymouth-switch-root-initramfs.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "plymouth-switch-root.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "polkit.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "power-profiles-daemon.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "raid-check.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "rc-local.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "rescue.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "rpc-gssd.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "rpc-statd-notify.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "rpc-statd.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "rpc-svcgssd.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "rpcbind.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "rpmdb-rebuild.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "rsyslog.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "rtkit-daemon.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "selinux-autorelabel-mark.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "smartd.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "sntp.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "ssh-host-keys-migration.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "sshd-keygen@ecdsa.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "sshd-keygen@ed25519.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "sshd-keygen@rsa.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "sshd.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "sssd-kcm.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "sssd.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "stratisd.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "switcheroo-control.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "syslog.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-ask-password-console.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-ask-password-plymouth.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-ask-password-wall.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-backlight@backlight:intel_backlight.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "systemd-battery-check.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-binfmt.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-boot-clear-sysfail.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-boot-random-seed.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-bsod.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-confext-initrd.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-confext.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-cryptenroll-firstboot.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-factory-reset-complete.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-firstboot.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-fsck-root.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-fsck@dev-disk-by\\x2duuid-0D29\\x2dDA8E.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "systemd-fsck@dev-disk-by\\x2duuid-9275a217\\x2d0914\\x2d44eb\\x2d9f03\\x2df107b1172f80.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "systemd-halt.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-hibernate-clear.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "systemd-hibernate-resume.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-homed-activate.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "systemd-homed.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "systemd-hostnamed.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-hwdb-update.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-importd.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-journal-catalog-update.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-journal-flush.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "systemd-journald.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "systemd-kexec.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-logind.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "systemd-machine-id-commit.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-machined.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "systemd-modules-load.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "systemd-network-generator.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "systemd-oomd.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "systemd-pcrlogin@1000.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-pcrmachine.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-pcrnvdone.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-pcrosseparator.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-pcrphase-initrd.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-pcrphase-sysinit.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-pcrphase.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-pcrproduct.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-poweroff.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-pstore.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-quotacheck-root.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-quotacheck.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-random-seed.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "systemd-reboot.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-remount-fs.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "systemd-repart.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-resolved.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "systemd-rfkill.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-soft-reboot.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-sysctl.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "systemd-sysext-initrd.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-sysext.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-sysusers.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-timesyncd.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-tmpfiles-clean.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-tmpfiles-setup-dev-early.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "systemd-tmpfiles-setup-dev.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "systemd-tmpfiles-setup.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "systemd-tpm2-setup-early.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-tpm2-setup.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-udev-load-credentials.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "systemd-udev-settle.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-udev-trigger.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "systemd-udevd.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "systemd-update-done.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "systemd-update-utmp.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "systemd-user-sessions.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "systemd-userdb-load-credentials.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "systemd-userdbd.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "systemd-vconsole-setup.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "systemd-zram-setup@zram0.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "thermald.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "tlp.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "tuned-ppd.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "tuned.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "udisks2.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "unbound-anchor.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "upower.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "uresourced.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "user-runtime-dir@1000.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "user@1000.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "vboxdrv.service",
+    "Estado": "active",
+    "Servicio": "exited"
+  },
+  {
+    "Nombre": "vboxservice.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "vgauthd.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "virt-secret-init-encryption.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "virtinterfaced.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "virtlock.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "virtlockd.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "virtlogd.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "virtnetworkd.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "virtnodedevd.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "virtnwfilterd.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "virtproxyd.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "virtqemud.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "virtsecretd.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "virtstoraged.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "vmtoolsd.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "wpa_supplicant.service",
+    "Estado": "active",
+    "Servicio": "running"
+  },
+  {
+    "Nombre": "xencommons.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "xendomains.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  },
+  {
+    "Nombre": "ypbind.service",
+    "Estado": "inactive",
+    "Servicio": "dead"
+  }
+]
+
+=== Seguridad ===
+Estado: Completado
+[
+  {
+    "Comprobacion": "Firewall firewalld",
+    "Resultado": "Activado"
+  },
+  {
+    "Comprobacion": "SELinux",
+    "Resultado": "Enforcing"
+  }
+]
