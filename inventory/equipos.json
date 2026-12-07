@@ -1,0 +1,40 @@
+{
+    "Equipos": [
+        {
+            "ID": 1,
+            "Nombre": "PC-WINDOWS-11",
+            "Sistema": "Windows 11",
+            "DireccionIP": "",
+            "Usuario": "",
+            "Puerto": 22,
+            "Protocolo": "SSH"
+        },
+        {
+           "ID": 2,
+           "Nombre": "PC-WINDOWS-10",
+           "Sistema": "Windows 10",
+           "DireccionIP": "",
+           "Usuario": "",
+           "Puerto": 22,
+           "Protocolo": "SSH"
+        },
+        {
+           "ID": 3,
+           "Nombre": "PC-CACHYOS",
+           "Sistema": "CachyOS",
+           "DireccionIP": "",
+           "Usuario": "",
+           "Puerto": 22,
+           "Protocolo": "SSH"
+        },
+        {
+           "ID": 4,
+           "Nombre": "PC-FEDORA",
+           "Sistema": "Fedora Linux",
+           "DireccionIP": "",
+           "Usuario": "",
+           "Puerto": 22,
+           "Protocolo": "SSH"
+        }
+    ]
+}

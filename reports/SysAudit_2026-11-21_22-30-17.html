@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SysAudit - Informe</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            color: #222;
+            margin: 40px;
+        }
+
+        header {
+            background: #202b3c;
+            color: white;
+            padding: 25px;
+            border-radius: 8px;
+        }
+
+        section {
+            background: white;
+            padding: 20px;
+            margin-top: 20px;
+            border-radius: 8px;
+        }
+
+        pre {
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+            font-family: Consolas, monospace;
+        }
+
+        h2 {
+            color: #245b91;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>SysAudit</h1>
+        <h2>Informe de diagnostico</h2>
+        <p>Equipo: fedora</p>
+        <p>Sistema: Fedora Linux 45 (Workstation Edition)</p>
+        <p>Fecha: 21-11-2026 22:30:17</p>
+    </header>
+
+    <section>
+    <h2>Informacion del sistema</h2>
+    <pre>=== INFORMACION DEL SISTEMA ===
+
+Equipo       : fedora
+Sistema      : Linux
+VersionSO    : 7.3.4.300
+Arquitectura : X64
+Procesadores : 4
+Usuario      : matyaz-paredes
+PowerShell   : 7.6.9
+Fecha        : 21-11-2026 10:30:17 p. m.</pre>
+</section>
+<section>
+    <h2>Almacenamiento</h2>
+    <pre>=== INFORMACION DE ALMACENAMIENTO ===
+
+Dispositivo : /dev/sda3
+Sistema     : btrfs
+TotalGB     : 928,93
+UsadoGB     : 38,49
+LibreGB     : 888,88
+Uso         : 5%
+Montaje     : /
+
+Dispositivo : efivarfs
+Sistema     : efivarfs
+TotalGB     : 0
+UsadoGB     : 0
+LibreGB     : 0
+Uso         : 64%
+Montaje     : /sys/firmware/efi/efivars
+
+Dispositivo : /dev/sda2
+Sistema     : ext4
+TotalGB     : 1,9
+UsadoGB     : 0,65
+LibreGB     : 1,13
+Uso         : 37%
+Montaje     : /boot
+
+Dispositivo : /dev/sda3
+Sistema     : btrfs
+TotalGB     : 928,93
+UsadoGB     : 38,49
+LibreGB     : 888,88
+Uso         : 5%
+Montaje     : /home
+
+Dispositivo : /dev/sda1
+Sistema     : vfat
+TotalGB     : 0,58
+UsadoGB     : 0,02
+LibreGB     : 0,57
+Uso         : 4%
+Montaje     : /boot/efi</pre>
+</section>
+<section>
+    <h2>Procesos</h2>
+    <pre>n=== PROCESOS ACTIVOS ===
+
+Nombre                         PID Memoria      CPU
+------                         --- -------      ---
+firefox                       6002 596,970 1150,240
+gnome-shell                   2499 282,520  640,430
+com.vscodium.co              33998 323,880  146,930
+Xwayland                      5554  84,130  143,720
+Isolated Web Co              28950 683,630  139,650
+localsearch-3                 2819  48,560   83,320
+opencode                     20235 328,520   43,950
+com.vscodium.co              33962 142,180   39,120
+com.vscodium.co              33902 237,330   30,900
+ibus-daemon                   2633  11,730   17,100
+systemd-oomd                   572   5,730   14,660
+btrfs-transaction              399   0,000   14,390
+nautilus                     35373 145,970   12,920
+Privileged Cont               6654 179,050   10,850
+pwsh                         35328 146,680   10,040
+kworker/u16:8-btrfs-delalloc  6368   0,000    9,680
+kcompactd0                      49   0,000    9,200
+ibus-extension-gtk3           2685  37,320    9,000
+com.vscodium.co              34535 156,180    8,260
+ptyxis                       34658 115,680    8,180</pre>
+</section>
+<section>
+    <h2>Red</h2>
+    <pre>=== INFORMACION DE RED ===
+
+Interfaz IPv4            Gateway       DNS
+-------- ----            -------       ---
+wlo1     192.168.1.17/24 192.168.1.254 127.0.0.53</pre>
+</section>
+<section>
+    <h2>Servicios</h2>
+    <pre>=== SERVICIOS DEL SISTEMA ===
+
+Nombre                                                                                    Estado   Servicio
+------                                                                                    ------   --------
+abrt-journal-core.service                                                                 active   running
+abrt-oops.service                                                                         active   running
+abrt-vmcore.service                                                                       inactive dead
+abrt-xorg.service                                                                         active   running
+abrtd.service                                                                             active   running
+accounts-daemon.service                                                                   active   running
+alsa-restore.service                                                                      inactive dead
+alsa-state.service                                                                        active   running
+apparmor.service                                                                          inactive dead
+atd.service                                                                               active   running
+audit-rules.service                                                                       inactive dead
+auditd.service                                                                            active   running
+auth-rpcgss-module.service                                                                inactive dead
+authselect-apply-changes.service                                                          active   exited
+auto-cpufreq.service                                                                      inactive dead
+autofs.service                                                                            inactive dead
+avahi-daemon.service                                                                      active   running
+bluetooth.service                                                                         active   running
+chronyd.service                                                                           active   running
+colord.service                                                                            active   running
+cpupower.service                                                                          inactive dead
+crond.service                                                                             active   running
+cups.service                                                                              active   running
+dbus-broker.service                                                                       active   running
+dm-event.service                                                                          inactive dead
+dnf-makecache.service                                                                     inactive dead
+dracut-cmdline.service                                                                    inactive dead
+dracut-initqueue.service                                                                  inactive dead
+dracut-mount.service                                                                      inactive dead
+dracut-pre-mount.service                                                                  inactive dead
+dracut-pre-pivot.service                                                                  inactive dead
+dracut-pre-trigger.service                                                                inactive dead
+dracut-pre-udev.service                                                                   inactive dead
+dracut-shutdown-onfailure.service                                                         inactive dead
+dracut-shutdown.service                                                                   active   exited
+ebtables.service                                                                          inactive dead
+emergency.service                                                                         inactive dead
+fips-crypto-policy-overlay.service                                                        inactive dead
+firewalld.service                                                                         active   running
+flatpak-add-fedora-repos.service                                                          inactive dead
+flatpak-system-helper.service                                                             inactive dead
+foomaticrip-upgrade.service                                                               inactive dead
+fstrim.service                                                                            inactive dead
+gdm.service                                                                               active   running
+getty@tty1.service                                                                        inactive dead
+grub2-systemd-integration.service                                                         inactive dead
+gssproxy.service                                                                          active   running
+initrd-cleanup.service                                                                    inactive dead
+initrd-parse-etc.service                                                                  inactive dead
+initrd-switch-root.service                                                                inactive dead
+initrd-udevadm-cleanup-db.service                                                         inactive dead
+intel_lpmd.service                                                                        inactive dead
+ip6tables.service                                                                         inactive dead
+ipset.service                                                                             inactive dead
+iptables.service                                                                          inactive dead
+irqbalance.service                                                                        active   running
+iscsi-init.service                                                                        inactive dead
+iscsi-onboot.service                                                                      inactive dead
+iscsi-shutdown.service                                                                    inactive dead
+iscsi-starter.service                                                                     inactive dead
+iscsi.service                                                                             inactive dead
+iscsid.service                                                                            inactive dead
+iscsiuio.service                                                                          inactive dead
+kdump.service                                                                             inactive dead
+kmod-static-nodes.service                                                                 active   exited
+kmsconvt@tty1.service                                                                     inactive dead
+ldconfig.service                                                                          inactive dead
+libvirtd.service                                                                          inactive dead
+livesys-late.service                                                                      inactive dead
+livesys.service                                                                           inactive dead
+logrotate.service                                                                         inactive dead
+lvm2-lvmpolld.service                                                                     inactive dead
+lvm2-monitor.service                                                                      active   exited
+mcelog.service                                                                            active   running
+mdmonitor.service                                                                         inactive dead
+mkinitcpio-generate-shutdown-ramfs.service                                                inactive dead
+ModemManager.service                                                                      active   running
+modprobe@configfs.service                                                                 inactive dead
+modprobe@dm_mod.service                                                                   inactive dead
+modprobe@drm.service                                                                      inactive dead
+modprobe@efi_pstore.service                                                               inactive dead
+modprobe@fuse.service                                                                     inactive dead
+modprobe@loop.service                                                                     inactive dead
+NetworkManager-wait-online.service                                                        active   exited
+NetworkManager.service                                                                    active   running
+nfs-idmapd.service                                                                        inactive dead
+nfs-mountd.service                                                                        inactive dead
+nfs-server.service                                                                        inactive dead
+nfs-utils.service                                                                         inactive dead
+nfsdcld.service                                                                           inactive dead
+nslcd.service                                                                             inactive dead
+ntpd.service                                                                              inactive dead
+ntpdate.service                                                                           inactive dead
+pcscd.service                                                                             active   running
+plocate-updatedb.service                                                                  inactive dead
+plymouth-halt.service                                                                     inactive dead
+plymouth-kexec.service                                                                    inactive dead
+plymouth-poweroff.service                                                                 inactive dead
+plymouth-quit-wait.service                                                                active   exited
+plymouth-quit.service                                                                     inactive dead
+plymouth-read-write.service                                                               active   exited
+plymouth-reboot.service                                                                   inactive dead
+plymouth-start.service                                                                    active   exited
+plymouth-switch-root-initramfs.service                                                    inactive dead
+plymouth-switch-root.service                                                              inactive dead
+polkit.service                                                                            active   running
+power-profiles-daemon.service                                                             inactive dead
+raid-check.service                                                                        inactive dead
+rc-local.service                                                                          inactive dead
+rescue.service                                                                            inactive dead
+rpc-gssd.service                                                                          inactive dead
+rpc-statd-notify.service                                                                  active   exited
+rpc-statd.service                                                                         inactive dead
+rpc-svcgssd.service                                                                       inactive dead
+rpcbind.service                                                                           inactive dead
+rpmdb-rebuild.service                                                                     inactive dead
+rsyslog.service                                                                           active   running
+rtkit-daemon.service                                                                      active   running
+selinux-autorelabel-mark.service                                                          inactive dead
+smartd.service                                                                            active   running
+sntp.service                                                                              inactive dead
+sssd-kcm.service                                                                          active   running
+sssd.service                                                                              inactive dead
+stratisd.service                                                                          active   running
+switcheroo-control.service                                                                active   running
+syslog.service                                                                            inactive dead
+systemd-ask-password-console.service                                                      inactive dead
+systemd-ask-password-plymouth.service                                                     inactive dead
+systemd-ask-password-wall.service                                                         inactive dead
+systemd-backlight@backlight:intel_backlight.service                                       active   exited
+systemd-battery-check.service                                                             inactive dead
+systemd-binfmt.service                                                                    inactive dead
+systemd-boot-clear-sysfail.service                                                        inactive dead
+systemd-boot-random-seed.service                                                          inactive dead
+systemd-bsod.service                                                                      inactive dead
+systemd-confext-initrd.service                                                            inactive dead
+systemd-confext.service                                                                   inactive dead
+systemd-cryptenroll-firstboot.service                                                     inactive dead
+systemd-factory-reset-complete.service                                                    inactive dead
+systemd-firstboot.service                                                                 inactive dead
+systemd-fsck-root.service                                                                 inactive dead
+systemd-fsck@dev-disk-by\x2duuid-0D29\x2dDA8E.service                                     active   exited
+systemd-fsck@dev-disk-by\x2duuid-9275a217\x2d0914\x2d44eb\x2d9f03\x2df107b1172f80.service active   exited
+systemd-halt.service                                                                      inactive dead
+systemd-hibernate-clear.service                                                           active   exited
+systemd-hibernate-resume.service                                                          inactive dead
+systemd-homed-activate.service                                                            active   exited
+systemd-homed.service                                                                     active   running
+systemd-hostnamed.service                                                                 inactive dead
+systemd-hwdb-update.service                                                               inactive dead
+systemd-importd.service                                                                   inactive dead
+systemd-journal-catalog-update.service                                                    inactive dead
+systemd-journal-flush.service                                                             active   exited
+systemd-journald.service                                                                  active   running
+systemd-kexec.service                                                                     inactive dead
+systemd-logind.service                                                                    active   running
+systemd-machine-id-commit.service                                                         inactive dead
+systemd-machined.service                                                                  active   running
+systemd-modules-load.service                                                              active   exited
+systemd-network-generator.service                                                         active   exited
+systemd-oomd.service                                                                      active   running
+systemd-pcrlogin@1000.service                                                             inactive dead
+systemd-pcrmachine.service                                                                inactive dead
+systemd-pcrnvdone.service                                                                 inactive dead
+systemd-pcrosseparator.service                                                            inactive dead
+systemd-pcrphase-initrd.service                                                           inactive dead
+systemd-pcrphase-sysinit.service                                                          inactive dead
+systemd-pcrphase.service                                                                  inactive dead
+systemd-pcrproduct.service                                                                inactive dead
+systemd-poweroff.service                                                                  inactive dead
+systemd-pstore.service                                                                    inactive dead
+systemd-quotacheck-root.service                                                           inactive dead
+systemd-quotacheck.service                                                                inactive dead
+systemd-random-seed.service                                                               active   exited
+systemd-reboot.service                                                                    inactive dead
+systemd-remount-fs.service                                                                active   exited
+systemd-repart.service                                                                    inactive dead
+systemd-resolved.service                                                                  active   running
+systemd-rfkill.service                                                                    inactive dead
+systemd-soft-reboot.service                                                               inactive dead
+systemd-sysctl.service                                                                    active   exited
+systemd-sysext-initrd.service                                                             inactive dead
+systemd-sysext.service                                                                    inactive dead
+systemd-sysusers.service                                                                  inactive dead
+systemd-timesyncd.service                                                                 inactive dead
+systemd-tmpfiles-clean.service                                                            inactive dead
+systemd-tmpfiles-setup-dev-early.service                                                  active   exited
+systemd-tmpfiles-setup-dev.service                                                        active   exited
+systemd-tmpfiles-setup.service                                                            active   exited
+systemd-tpm2-setup-early.service                                                          inactive dead
+systemd-tpm2-setup.service                                                                inactive dead
+systemd-udev-load-credentials.service                                                     active   exited
+systemd-udev-settle.service                                                               inactive dead
+systemd-udev-trigger.service                                                              active   exited
+systemd-udevd.service                                                                     active   running
+systemd-update-done.service                                                               inactive dead
+systemd-update-utmp.service                                                               active   exited
+systemd-user-sessions.service                                                             active   exited
+systemd-userdb-load-credentials.service                                                   active   exited
+systemd-userdbd.service                                                                   active   running
+systemd-vconsole-setup.service                                                            active   exited
+systemd-zram-setup@zram0.service                                                          active   exited
+thermald.service                                                                          active   running
+tlp.service                                                                               inactive dead
+tuned-ppd.service                                                                         active   running
+tuned.service                                                                             active   running
+udisks2.service                                                                           active   running
+unbound-anchor.service                                                                    inactive dead
+upower.service                                                                            active   running
+uresourced.service                                                                        active   running
+user-runtime-dir@1000.service                                                             active   exited
+user@1000.service                                                                         active   running
+vboxservice.service                                                                       inactive dead
+vgauthd.service                                                                           inactive dead
+virt-secret-init-encryption.service                                                       inactive dead
+virtinterfaced.service                                                                    inactive dead
+virtlock.service                                                                          inactive dead
+virtlockd.service                                                                         inactive dead
+virtlogd.service                                                                          inactive dead
+virtnetworkd.service                                                                      inactive dead
+virtnodedevd.service                                                                      inactive dead
+virtnwfilterd.service                                                                     inactive dead
+virtproxyd.service                                                                        inactive dead
+virtqemud.service                                                                         inactive dead
+virtsecretd.service                                                                       inactive dead
+virtstoraged.service                                                                      inactive dead
+vmtoolsd.service                                                                          inactive dead
+wpa_supplicant.service                                                                    active   running
+xencommons.service                                                                        inactive dead
+xendomains.service                                                                        inactive dead
+ypbind.service                                                                            inactive dead</pre>
+</section>
+<section>
+    <h2>Seguridad</h2>
+    <pre>=== AUDITORIA DE SEGURIDAD ===
+
+Comprobacion       Resultado
+------------       ---------
+Firewall firewalld Activado
+SELinux            Enforcing</pre>
+</section>
+
+</body>
+</html>

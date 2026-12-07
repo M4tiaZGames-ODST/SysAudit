@@ -1,0 +1,40 @@
+{
+    "Informes": [
+        {
+            "ID": 1,
+            "Nombre": "Información del sistema",
+            "Modulo": "SystemInfo",
+            "Funcion": "Get-SystemInfo"
+        },
+        {
+            "ID": 2,
+            "Nombre": "Almacenamiento",
+            "Modulo": "Storage",
+            "Funcion": "Get-StorageInfo"
+        },
+        {
+            "ID": 3,
+            "Nombre": "Procesos",
+            "Modulo": "Processes",
+            "Funcion": "Get-ProcessInfo"
+        },
+        {
+            "ID": 4,
+            "Nombre": "Red",
+            "Modulo": "Network",
+            "Funcion": "Get-NetworkInfo"
+        },
+        {
+            "ID": 5,
+            "Nombre": "Servicios",
+            "Modulo": "Services",
+            "Funcion": "Get-ServiceInfo"
+        },
+        {
+            "ID": 6,
+            "Nombre": "Seguridad",
+            "Modulo": "Security",
+            "Funcion": "Get-SecurityInfo"
+        }
+    ]
+}
