@@ -46,7 +46,20 @@ function Get-StorageInfo {
         $ExitCode = $LASTEXITCODE
 
         if ($ExitCode -ne 0) {
-            throw "Error ejecutando df. Codigo de salida: $ExitCode"
+
+        if (Get-Command Write-SysAuditLog -ErrorAction SilentlyContinue) {
+        Write-SysAuditLog `
+            -Level ERROR `
+            -Message "df fallo. Codigo de salida: $ExitCode"
+        }   
+
+        throw "Error ejecutando df. Codigo de salida: $ExitCode"
+        }
+
+        if (Get-Command Write-SysAuditLog -ErrorAction SilentlyContinue) {
+            Write-SysAuditLog `
+            -Level SUCCESS `
+            -Message "df ejecutado correctamente. Codigo de salida: $ExitCode"
         }
 
         foreach ($Line in ($Disks | Select-Object -Skip 1)) {

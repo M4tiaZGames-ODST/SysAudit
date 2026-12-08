@@ -35,10 +35,23 @@ function Get-ServiceInfo {
             --plain `
             --no-legend
 
-        $ExitCode = $LASTEXITCODE
+       $ExitCode = $LASTEXITCODE
 
         if ($ExitCode -ne 0) {
-            throw "Error ejecutando systemctl. Codigo de salida: $ExitCode"
+
+        if (Get-Command Write-SysAuditLog -ErrorAction SilentlyContinue) {
+        Write-SysAuditLog `
+            -Level ERROR `
+            -Message "systemctl list-units fallo. Codigo de salida: $ExitCode"
+        }   
+
+        throw "Error ejecutando systemctl. Codigo de salida: $ExitCode"
+        }
+
+        if (Get-Command Write-SysAuditLog -ErrorAction SilentlyContinue) {
+            Write-SysAuditLog `
+            -Level SUCCESS `
+            -Message "systemctl list-units ejecutado correctamente. Codigo de salida: $ExitCode"
         }
 
         foreach ($Line in $Services) {

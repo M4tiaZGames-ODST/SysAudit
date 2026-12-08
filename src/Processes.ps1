@@ -7,26 +7,45 @@
 
 function Get-ProcessInfo {
 
-    $Processes = Get-Process -ErrorAction Stop |
-        Sort-Object CPU -Descending |
-        Select-Object -First 20
+    try {
 
-    $ProcessInfo = foreach ($Process in $Processes) {
+        $Processes = Get-Process -ErrorAction Stop |
+            Sort-Object CPU -Descending |
+            Select-Object -First 20
 
-        [PSCustomObject]@{
-            Nombre  = $Process.ProcessName
-            PID     = $Process.Id
-            Memoria = [math]::Round($Process.WorkingSet64 / 1MB, 2)
-            CPU     = if ($null -ne $Process.CPU) {
-                [math]::Round($Process.CPU, 2)
-            }
-            else {
-                0
+        $ProcessInfo = foreach ($Process in $Processes) {
+
+            [PSCustomObject]@{
+                Nombre  = $Process.ProcessName
+                PID     = $Process.Id
+                Memoria = [math]::Round($Process.WorkingSet64 / 1MB, 2)
+                CPU     = if ($null -ne $Process.CPU) {
+                    [math]::Round($Process.CPU, 2)
+                }
+                else {
+                    0
+                }
             }
         }
-    }
 
-    return $ProcessInfo
+        if (Get-Command Write-SysAuditLog -ErrorAction SilentlyContinue) {
+            Write-SysAuditLog `
+                -Level SUCCESS `
+                -Message "Informacion de procesos obtenida correctamente. Procesos encontrados: $($ProcessInfo.Count)"
+        }
+
+        return $ProcessInfo
+    }
+    catch {
+
+        if (Get-Command Write-SysAuditLog -ErrorAction SilentlyContinue) {
+            Write-SysAuditLog `
+                -Level ERROR `
+                -Message "Error obteniendo informacion de procesos: $_"
+        }
+
+        throw
+    }
 }
 
 function Show-ProcessInfo {

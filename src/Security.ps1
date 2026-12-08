@@ -27,8 +27,14 @@ function Get-SecurityInfo {
             }
         }
         catch {
-            Write-Warning "No se pudo consultar el firewall."
-        }
+        Write-Warning "No se pudo consultar el firewall."
+
+        if (Get-Command Write-SysAuditLog -ErrorAction SilentlyContinue) {
+            Write-SysAuditLog `
+            -Level ERROR `
+            -Message "Error consultando el firewall de Windows: $_"
+    }
+}
 
         try {
             if (Get-Command Get-MpComputerStatus -ErrorAction SilentlyContinue) {
@@ -46,8 +52,14 @@ function Get-SecurityInfo {
             }
         }
         catch {
-            Write-Warning "No se pudo consultar Windows Defender."
+        Write-Warning "No se pudo consultar Windows Defender."
+
+        if (Get-Command Write-SysAuditLog -ErrorAction SilentlyContinue) {
+            Write-SysAuditLog `
+            -Level ERROR `
+            -Message "Error consultando Windows Defender: $_"
         }
+}
     }
     elseif ($IsLinux) {
 
@@ -55,30 +67,77 @@ function Get-SecurityInfo {
         if (Get-Command systemctl -ErrorAction SilentlyContinue) {
 
             $Firewall = & systemctl is-active firewalld 2>$null
-            $FirewallExitCode = $LASTEXITCODE
+$FirewallExitCode = $LASTEXITCODE
 
-            $SecurityInfo += [PSCustomObject]@{
-                Comprobacion = "Firewall firewalld"
-                Resultado = if ($FirewallExitCode -eq 0) {
-                    "Activado"
-                } else {
-                    "Inactivo"
-                }
-            }
+if ($FirewallExitCode -eq 0) {
+
+    $FirewallStatus = "Activado"
+
+    if (Get-Command Write-SysAuditLog -ErrorAction SilentlyContinue) {
+        Write-SysAuditLog `
+            -Level SUCCESS `
+            -Message "firewalld esta activo. Codigo de salida: $FirewallExitCode"
+    }
+}
+elseif ($FirewallExitCode -eq 3) {
+
+    $FirewallStatus = "Inactivo"
+
+    if (Get-Command Write-SysAuditLog -ErrorAction SilentlyContinue) {
+        Write-SysAuditLog `
+            -Level WARNING `
+            -Message "firewalld esta inactivo. Codigo de salida: $FirewallExitCode"
+    }
+}
+else {
+
+    $FirewallStatus = "No disponible"
+
+    if (Get-Command Write-SysAuditLog -ErrorAction SilentlyContinue) {
+        Write-SysAuditLog `
+            -Level ERROR `
+            -Message "Error consultando firewalld. Codigo de salida: $FirewallExitCode"
+    }
+}
+
+$SecurityInfo += [PSCustomObject]@{
+    Comprobacion = "Firewall firewalld"
+    Resultado = $FirewallStatus
+}
         }
 
         # Comprobar SELinux
         if (Get-Command getenforce -ErrorAction SilentlyContinue) {
 
             $SELinux = & getenforce 2>$null
-            $SELinuxExitCode = $LASTEXITCODE
+$SELinuxExitCode = $LASTEXITCODE
 
-            if ($SELinuxExitCode -eq 0) {
-                $SecurityInfo += [PSCustomObject]@{
-                    Comprobacion = "SELinux"
-                    Resultado = $SELinux
-                }
-            }
+if ($SELinuxExitCode -eq 0) {
+
+    if (Get-Command Write-SysAuditLog -ErrorAction SilentlyContinue) {
+        Write-SysAuditLog `
+            -Level SUCCESS `
+            -Message "SELinux consultado correctamente. Estado: $SELinux. Codigo de salida: $SELinuxExitCode"
+    }
+
+    $SecurityInfo += [PSCustomObject]@{
+        Comprobacion = "SELinux"
+        Resultado = $SELinux
+    }
+}
+else {
+
+    if (Get-Command Write-SysAuditLog -ErrorAction SilentlyContinue) {
+        Write-SysAuditLog `
+            -Level ERROR `
+            -Message "Error consultando SELinux. Codigo de salida: $SELinuxExitCode"
+    }
+
+    $SecurityInfo += [PSCustomObject]@{
+        Comprobacion = "SELinux"
+        Resultado = "No disponible"
+    }
+}
         }
     }
     else {
@@ -105,5 +164,6 @@ function Show-SecurityInfo {
     }
     catch {
         Write-Error "SysAudit: Error obteniendo informacion de seguridad: $_"
+        throw
     }
 }

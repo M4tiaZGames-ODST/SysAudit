@@ -37,21 +37,64 @@ function Get-NetworkInfo {
         $AddressExitCode = $LASTEXITCODE
 
         if ($AddressExitCode -ne 0) {
-            throw "Error obteniendo direcciones IP. Codigo: $AddressExitCode"
+
+        if (Get-Command Write-SysAuditLog -ErrorAction SilentlyContinue) {
+            Write-SysAuditLog `
+            -Level ERROR `
+            -Message "ip addr fallo. Codigo de salida: $AddressExitCode"
+        }
+
+        throw "Error obteniendo direcciones IP. Codigo: $AddressExitCode"
+        }
+
+        if (Get-Command Write-SysAuditLog -ErrorAction SilentlyContinue) {
+        Write-SysAuditLog `
+            -Level SUCCESS `
+            -Message "ip addr ejecutado correctamente. Codigo de salida: $AddressExitCode"
         }
 
         $Routes = & ip route show default
-        $RouteExitCode = $LASTEXITCODE
+$RouteExitCode = $LASTEXITCODE
 
-        if ($RouteExitCode -ne 0) {
-            throw "Error obteniendo rutas de red. Codigo: $RouteExitCode"
+if ($RouteExitCode -ne 0) {
+
+    if (Get-Command Write-SysAuditLog -ErrorAction SilentlyContinue) {
+        Write-SysAuditLog `
+            -Level ERROR `
+            -Message "ip route fallo. Codigo de salida: $RouteExitCode"
+    }
+
+    throw "Error obteniendo rutas de red. Codigo: $RouteExitCode"
+}
+
+if (Get-Command Write-SysAuditLog -ErrorAction SilentlyContinue) {
+    Write-SysAuditLog `
+        -Level SUCCESS `
+        -Message "ip route ejecutado correctamente. Codigo de salida: $RouteExitCode"
+}
+
+       try {
+    $DNS = Get-Content /etc/resolv.conf -ErrorAction Stop |
+        Where-Object { $_ -match '^\s*nameserver\s+' } |
+        ForEach-Object {
+            ($_ -replace '^\s*nameserver\s+', '').Trim()
         }
 
-        $DNS = Get-Content /etc/resolv.conf -ErrorAction Stop |
-            Where-Object { $_ -match '^\s*nameserver\s+' } |
-            ForEach-Object {
-                ($_ -replace '^\s*nameserver\s+', '').Trim()
-            }
+    if (Get-Command Write-SysAuditLog -ErrorAction SilentlyContinue) {
+        Write-SysAuditLog `
+            -Level SUCCESS `
+            -Message "Servidores DNS obtenidos correctamente."
+    }
+}
+catch {
+    if (Get-Command Write-SysAuditLog -ErrorAction SilentlyContinue) {
+        Write-SysAuditLog `
+            -Level ERROR `
+            -Message "Error obteniendo servidores DNS: $_"
+    }
+
+    throw
+}
 
         foreach ($Line in $Addresses) {
 
@@ -110,5 +153,6 @@ function Show-NetworkInfo {
     }
     catch {
         Write-Error "SysAudit: Error obteniendo informacion de red: $_"
+        throw
     }
 }
