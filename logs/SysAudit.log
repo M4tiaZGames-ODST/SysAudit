@@ -592,3 +592,217 @@ PowerShell: 7.6.9
 [2026-12-07 21:09:00] [SUCCESS] Modulo cargado: Reports.ps1
 [2026-12-07 21:09:00] [SUCCESS] Modulo cargado: Maintenance.ps1
 [2026-12-07 21:09:00] [SUCCESS] Modulo cargado: RemoteAudit.ps1
+
+========================================
+INICIO DE SYSAUDIT
+========================================
+Fecha: 2026-12-09 14:15:19
+Usuario: matyaz-paredes
+Equipo: fedora
+Sistema: Fedora Linux 45 (Workstation Edition)
+PowerShell: 7.6.9
+========================================
+
+[2026-12-09 14:15:19] [INFO] Sistema SysAudit iniciado.
+[2026-12-09 14:15:19] [SUCCESS] Modulo cargado: SystemInfo.ps1
+[2026-12-09 14:15:19] [SUCCESS] Modulo cargado: Storage.ps1
+[2026-12-09 14:15:19] [SUCCESS] Modulo cargado: Processes.ps1
+[2026-12-09 14:15:19] [SUCCESS] Modulo cargado: Network.ps1
+[2026-12-09 14:15:19] [SUCCESS] Modulo cargado: Services.ps1
+[2026-12-09 14:15:19] [SUCCESS] Modulo cargado: Security.ps1
+[2026-12-09 14:15:19] [SUCCESS] Modulo cargado: Reports.ps1
+[2026-12-09 14:15:19] [SUCCESS] Modulo cargado: Maintenance.ps1
+[2026-12-09 14:15:19] [SUCCESS] Modulo cargado: RemoteAudit.ps1
+[2026-12-09 14:15:22] [INFO] Opcion seleccionada: 11
+[2026-12-09 14:21:38] [INFO] Opcion seleccionada: 
+[2026-12-09 14:21:38] [WARNING] Opcion no valida: 
+[2026-12-09 14:21:41] [INFO] Opcion seleccionada: 0
+[2026-12-09 14:21:41] [INFO] El usuario solicito cerrar SysAudit.
+[2026-12-09 14:21:41] [INFO] Estado de modulos consultado. Cargados: 9. Errores de carga: 0. Ejecutados: 0. Omitidos: 9. Errores de ejecucion: 0.
+[2026-12-09 14:21:41] [INFO] Proceso de finalizacion ejecutado.
+[2026-12-09 14:21:41] [SUCCESS] SysAudit finalizado. Duracion: 00:06:21.9151803
+
+========================================
+FIN DE SYSAUDIT
+Fecha: 2026-12-09 14:21:41
+========================================
+
+
+========================================
+INICIO DE SYSAUDIT
+========================================
+Fecha: 2026-12-09 14:23:31
+Usuario: matyaz-paredes
+Equipo: fedora
+Sistema: Fedora Linux 45 (Workstation Edition)
+PowerShell: 7.6.9
+========================================
+
+[2026-12-09 14:23:31] [INFO] Sistema SysAudit iniciado.
+[2026-12-09 14:23:31] [SUCCESS] Modulo cargado: SystemInfo.ps1
+[2026-12-09 14:23:31] [SUCCESS] Modulo cargado: Storage.ps1
+[2026-12-09 14:23:31] [SUCCESS] Modulo cargado: Processes.ps1
+[2026-12-09 14:23:31] [SUCCESS] Modulo cargado: Network.ps1
+[2026-12-09 14:23:31] [SUCCESS] Modulo cargado: Services.ps1
+[2026-12-09 14:23:31] [SUCCESS] Modulo cargado: Security.ps1
+[2026-12-09 14:23:31] [SUCCESS] Modulo cargado: Reports.ps1
+[2026-12-09 14:23:31] [SUCCESS] Modulo cargado: Maintenance.ps1
+[2026-12-09 14:23:31] [SUCCESS] Modulo cargado: RemoteAudit.ps1
+[2026-12-09 14:23:45] [INFO] Opcion seleccionada: 11
+[2026-12-09 14:24:18] [INFO] Opcion seleccionada: 0
+[2026-12-09 14:24:18] [INFO] El usuario solicito cerrar SysAudit.
+[2026-12-09 14:24:18] [INFO] Estado de modulos consultado. Cargados: 9. Errores de carga: 0. Ejecutados: 0. Omitidos: 9. Errores de ejecucion: 0.
+[2026-12-09 14:24:18] [INFO] Proceso de finalizacion ejecutado.
+[2026-12-09 14:24:18] [SUCCESS] SysAudit finalizado. Duracion: 00:00:47.4837728
+
+========================================
+FIN DE SYSAUDIT
+Fecha: 2026-12-09 14:24:18
+========================================
+
+
+========================================
+INICIO DE SYSAUDIT
+========================================
+Fecha: 2026-12-09 14:26:51
+Usuario: matyaz-paredes
+Equipo: fedora
+Sistema: Fedora Linux 45 (Workstation Edition)
+PowerShell: 7.6.9
+========================================
+
+[2026-12-09 14:27:02] [INFO] Informacion del sistema recopilada:
+[2026-12-09 14:27:02] [INFO] Equipo: fedora
+[2026-12-09 14:27:02] [INFO] Sistema operativo: Linux
+[2026-12-09 14:27:02] [INFO] Version del sistema: 7.3.8.300
+[2026-12-09 14:27:02] [INFO] Arquitectura: X64
+[2026-12-09 14:27:02] [INFO] Procesadores: 4
+[2026-12-09 14:27:02] [INFO] Usuario: matyaz-paredes
+[2026-12-09 14:27:02] [INFO] PowerShell: 7.6.9
+[2026-12-09 14:27:02] [INFO] Fecha de recopilacion: 2026-12-09 14:27:02
+[2026-12-09 14:27:02] [SUCCESS] Informacion del sistema recopilada correctamente.
+
+========================================
+INICIO DE SYSAUDIT
+========================================
+Fecha: 2026-12-09 14:29:42
+Usuario: matyaz-paredes
+Equipo: fedora
+Sistema: Fedora Linux 45 (Workstation Edition)
+PowerShell: 7.6.9
+========================================
+
+[2026-12-09 14:29:52] [WARNING] No se encontraron unidades de almacenamiento.
+
+========================================
+INICIO DE SYSAUDIT
+========================================
+Fecha: 2026-12-09 14:33:03
+Usuario: matyaz-paredes
+Equipo: fedora
+Sistema: Fedora Linux 45 (Workstation Edition)
+PowerShell: 7.6.9
+========================================
+
+[2026-12-09 14:33:12] [SUCCESS] df ejecutado correctamente. Codigo de salida: 0
+[2026-12-09 14:33:12] [INFO] Informacion de almacenamiento recopilada:
+[2026-12-09 14:33:12] [INFO] Dispositivo: /dev/sda3
+[2026-12-09 14:33:12] [INFO] Sistema de archivos: btrfs
+[2026-12-09 14:33:12] [INFO] Capacidad total: 928.93 GB
+[2026-12-09 14:33:12] [INFO] Espacio utilizado: 81.16 GB
+[2026-12-09 14:33:12] [INFO] Espacio disponible: 846.67 GB
+[2026-12-09 14:33:12] [INFO] Uso: 9%
+[2026-12-09 14:33:12] [INFO] Punto de montaje: /
+[2026-12-09 14:33:12] [INFO] Dispositivo: efivarfs
+[2026-12-09 14:33:12] [INFO] Sistema de archivos: efivarfs
+[2026-12-09 14:33:12] [INFO] Capacidad total: 0 GB
+[2026-12-09 14:33:12] [INFO] Espacio utilizado: 0 GB
+[2026-12-09 14:33:12] [INFO] Espacio disponible: 0 GB
+[2026-12-09 14:33:12] [INFO] Uso: 55%
+[2026-12-09 14:33:12] [INFO] Punto de montaje: /sys/firmware/efi/efivars
+[2026-12-09 14:33:12] [INFO] Dispositivo: /dev/sda2
+[2026-12-09 14:33:12] [INFO] Sistema de archivos: ext4
+[2026-12-09 14:33:12] [INFO] Capacidad total: 1.9 GB
+[2026-12-09 14:33:12] [INFO] Espacio utilizado: 0.68 GB
+[2026-12-09 14:33:12] [INFO] Espacio disponible: 1.11 GB
+[2026-12-09 14:33:12] [INFO] Uso: 38%
+[2026-12-09 14:33:12] [INFO] Punto de montaje: /boot
+[2026-12-09 14:33:12] [INFO] Dispositivo: /dev/sda1
+[2026-12-09 14:33:12] [INFO] Sistema de archivos: vfat
+[2026-12-09 14:33:12] [INFO] Capacidad total: 0.58 GB
+[2026-12-09 14:33:12] [INFO] Espacio utilizado: 0.02 GB
+[2026-12-09 14:33:12] [INFO] Espacio disponible: 0.57 GB
+[2026-12-09 14:33:12] [INFO] Uso: 4%
+[2026-12-09 14:33:12] [INFO] Punto de montaje: /boot/efi
+[2026-12-09 14:33:12] [INFO] Dispositivo: /dev/sda3
+[2026-12-09 14:33:12] [INFO] Sistema de archivos: btrfs
+[2026-12-09 14:33:12] [INFO] Capacidad total: 928.93 GB
+[2026-12-09 14:33:12] [INFO] Espacio utilizado: 81.16 GB
+[2026-12-09 14:33:12] [INFO] Espacio disponible: 846.67 GB
+[2026-12-09 14:33:12] [INFO] Uso: 9%
+[2026-12-09 14:33:12] [INFO] Punto de montaje: /home
+[2026-12-09 14:33:12] [SUCCESS] Informacion de almacenamiento recopilada correctamente.
+[2026-12-09 14:33:12] [INFO] Consulta de almacenamiento finalizada.
+
+========================================
+INICIO DE SYSAUDIT
+========================================
+Fecha: 2026-12-09 14:34:47
+Usuario: matyaz-paredes
+Equipo: fedora
+Sistema: Fedora Linux 45 (Workstation Edition)
+PowerShell: 7.6.9
+========================================
+
+[2026-12-09 14:35:13] [INFO] Informacion de procesos recopilada.
+[2026-12-09 14:35:13] [INFO] Cantidad de procesos registrados: 20
+[2026-12-09 14:35:13] [INFO] Proceso: chrome --type=renderer --crashpad-handler-pid=9 --enable-crash-reporter=,stable --change-stack-guard-on-fork=enable --ozone-platform=wayland --lang=es-419 --num-raster-threads=2 --enable-main-frame-before-activation --renderer-client-id=12 --launch-time-ticks=1511999753 --shared-files=v8_context_snapshot_data:100 --metrics-shmem-handle=4,i,15064396219639164884,11627063053854682890,1572864 --field-trial-handle=3,i,10501142659436518935,12798061889149662044,262144 --variations-seed-version --pseudonymization-salt-handle=7,i,4973783773787286216,14869612158796104369,4 --trace-process-track-uuid=3190708997556373682 | PID: 7495 | Memoria: 631.89 MB | CPU: 320.35 segundos
+[2026-12-09 14:35:13] [INFO] Proceso: gnome-shell | PID: 1351 | Memoria: 285.56 MB | CPU: 318.97 segundos
+[2026-12-09 14:35:13] [INFO] Proceso: com.vscodium.co | PID: 6222 | Memoria: 387.16 MB | CPU: 182.21 segundos
+[2026-12-09 14:35:13] [INFO] Proceso: chrome | PID: 7327 | Memoria: 174.63 MB | CPU: 61.77 segundos
+[2026-12-09 14:35:13] [INFO] Proceso: chrome --class=org.ecosia.Browser --ozone-platform-hint=auto | PID: 7254 | Memoria: 325.19 MB | CPU: 53.19 segundos
+[2026-12-09 14:35:13] [INFO] Proceso: com.vscodium.co | PID: 6187 | Memoria: 144.91 MB | CPU: 49.78 segundos
+[2026-12-09 14:35:13] [INFO] Proceso: pwsh | PID: 6450 | Memoria: 228.93 MB | CPU: 40.84 segundos
+[2026-12-09 14:35:13] [INFO] Proceso: com.vscodium.co | PID: 6125 | Memoria: 247.14 MB | CPU: 33.79 segundos
+[2026-12-09 14:35:13] [INFO] Proceso: pwsh | PID: 6948 | Memoria: 189.52 MB | CPU: 30.83 segundos
+[2026-12-09 14:35:13] [INFO] Proceso: ptyxis | PID: 6524 | Memoria: 112.45 MB | CPU: 29.88 segundos
+[2026-12-09 14:35:13] [INFO] Proceso: com.vscodium.co | PID: 6291 | Memoria: 191 MB | CPU: 14.16 segundos
+[2026-12-09 14:35:13] [INFO] Proceso: kworker/u16:4-btrfs-endio-write | PID: 83 | Memoria: 0 MB | CPU: 13.89 segundos
+[2026-12-09 14:35:13] [INFO] Proceso: ibus-daemon | PID: 1517 | Memoria: 11.63 MB | CPU: 12.16 segundos
+[2026-12-09 14:35:13] [INFO] Proceso: btrfs-transaction | PID: 397 | Memoria: 0 MB | CPU: 11.68 segundos
+[2026-12-09 14:35:13] [INFO] Proceso: kworker/u16:0-btrfs-endio-write | PID: 13 | Memoria: 0 MB | CPU: 11.56 segundos
+[2026-12-09 14:35:13] [INFO] Proceso: systemd-oomd | PID: 573 | Memoria: 5.97 MB | CPU: 10.77 segundos
+[2026-12-09 14:35:13] [INFO] Proceso: systemd | PID: 1 | Memoria: 22.43 MB | CPU: 8.99 segundos
+[2026-12-09 14:35:13] [INFO] Proceso: kworker/u16:8-btrfs-endio-write | PID: 4585 | Memoria: 0 MB | CPU: 8.6 segundos
+[2026-12-09 14:35:13] [INFO] Proceso: avahi-daemon: running [fedora.local] | PID: 717 | Memoria: 5.24 MB | CPU: 8.22 segundos
+[2026-12-09 14:35:13] [INFO] Proceso: ibus-extension-gtk3 | PID: 1654 | Memoria: 38.07 MB | CPU: 8 segundos
+[2026-12-09 14:35:13] [SUCCESS] Informacion de procesos obtenida correctamente.
+[2026-12-09 14:35:13] [INFO] Consulta de procesos finalizada.
+
+========================================
+INICIO DE SYSAUDIT
+========================================
+Fecha: 2026-12-09 14:37:05
+Usuario: matyaz-paredes
+Equipo: fedora
+Sistema: Fedora Linux 45 (Workstation Edition)
+PowerShell: 7.6.9
+========================================
+
+[2026-12-09 14:37:13] [SUCCESS] ip addr ejecutado correctamente. Codigo de salida: 0
+[2026-12-09 14:37:13] [SUCCESS] ip route ejecutado correctamente. Codigo de salida: 0
+[2026-12-09 14:37:13] [SUCCESS] Servidores DNS obtenidos correctamente.
+
+========================================
+INICIO DE SYSAUDIT
+========================================
+Fecha: 2026-12-09 14:38:26
+Usuario: matyaz-paredes
+Equipo: fedora
+Sistema: Fedora Linux 45 (Workstation Edition)
+PowerShell: 7.6.9
+========================================
+
+[2026-12-09 14:38:26] [SUCCESS] ip addr ejecutado correctamente. Codigo de salida: 0
+[2026-12-09 14:38:26] [SUCCESS] ip route ejecutado correctamente. Codigo de salida: 0
+[2026-12-09 14:38:26] [SUCCESS] Servidores DNS obtenidos correctamente.
